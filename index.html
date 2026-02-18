@@ -1,73 +1,383 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Visito - Your visitor management solution">
-    <title>Visito</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visito — Turn messaging into your #1 booking channel</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="nav">
-            <div class="logo">Visito</div>
-            <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero">
-            <div class="container">
-                <h1 class="hero-title">Welcome to Visito</h1>
-                <p class="hero-subtitle">Modern visitor management made simple</p>
-                <button class="cta-button">Get Started</button>
+  <!-- ═══ NAV ═══ -->
+  <nav>
+    <a class="nav-logo" href="#">
+      <svg viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="62" font-family="Inter, -apple-system, sans-serif" font-size="68" font-weight="800" fill="#007A61" letter-spacing="-3">visito</text>
+      </svg>
+    </a>
+    <div class="nav-links">
+      <a href="#">Industries</a>
+      <a href="#">Case studies</a>
+      <a href="#">Resources</a>
+      <a class="btn-primary" href="#">Book a demo</a>
+    </div>
+  </nav>
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <h1>Turn messaging into your #1 booking channel</h1>
+    <p>Visito's AI agents answer questions, share real-time pricing and availability, and help customers book on WhatsApp, Instagram, Messenger, and your website chat. 24/7 in 100+ languages.</p>
+    <div class="hero-cta-row">
+      <a class="btn-primary btn-primary-lg" href="#">Book a demo</a>
+    </div>
+    <div class="channels">
+      <span class="channel-pill"><span class="channel-dot" style="background: #25D366"></span> WhatsApp</span>
+      <span class="channel-pill"><span class="channel-dot" style="background: #E1306C"></span> Instagram</span>
+      <span class="channel-pill"><span class="channel-dot" style="background: #0084FF"></span> Messenger</span>
+      <span class="channel-pill"><span class="channel-dot" style="background: #7C9189"></span> Website chat</span>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-inner">
+        <div class="mock-chat">
+          <div class="mock-chat-header">
+            <div class="mock-avatar">JR</div>
+            <div>
+              <div class="mock-chat-name">Juan Reyes</div>
+              <div class="mock-chat-status">via WhatsApp</div>
             </div>
-        </section>
-
-        <section id="features" class="features">
-            <div class="container">
-                <h2>Features</h2>
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <h3>Easy Check-in</h3>
-                        <p>Streamlined visitor registration process</p>
-                    </div>
-                    <div class="feature-card">
-                        <h3>Secure</h3>
-                        <p>Enterprise-grade security for your data</p>
-                    </div>
-                    <div class="feature-card">
-                        <h3>Analytics</h3>
-                        <p>Insights into your visitor patterns</p>
-                    </div>
-                </div>
+          </div>
+          <div class="mock-bubble incoming">Hi! Do you have availability for 2 people this Saturday?</div>
+          <div class="mock-bubble outgoing">Hi Juan! Yes, we have availability. Here are the best options for 2 guests:</div>
+          <div class="mock-bubble outgoing booking" style="font-size:12px">
+            <strong>🏷 Deluxe Room</strong> — $129/night<br>
+            <strong>🏷 Ocean View</strong> — $159/night<br>
+            <strong>🏷 Suite</strong> — $189/night
+          </div>
+          <div class="mock-bubble incoming">The ocean view, please!</div>
+          <div class="mock-bubble outgoing" style="font-size:12px">Confirmed! Ocean View, Sat Feb 21, $159. Payment link sent.</div>
+        </div>
+        <div class="mock-dashboard">
+          <div class="mock-dash-title">Booking dashboard</div>
+          <div class="mock-stat-row">
+            <div class="mock-stat">
+              <div class="mock-stat-label">Bookings today</div>
+              <div class="mock-stat-value">14</div>
+              <div class="mock-stat-change">↑ 32% vs last week</div>
             </div>
-        </section>
-
-        <section id="about" class="about">
-            <div class="container">
-                <h2>About Visito</h2>
-                <p>Visito is your complete visitor management solution, designed to make managing guests simple and efficient.</p>
+            <div class="mock-stat">
+              <div class="mock-stat-label">Automated</div>
+              <div class="mock-stat-value">91%</div>
+              <div class="mock-stat-change">of conversations</div>
             </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Get in Touch</h2>
-                <p>Ready to transform your visitor experience?</p>
-                <button class="cta-button">Contact Us</button>
+          </div>
+          <div class="mock-stat-row">
+            <div class="mock-stat">
+              <div class="mock-stat-label">Avg response time</div>
+              <div class="mock-stat-value">8s</div>
+              <div class="mock-stat-change">↓ from 4.2 hours</div>
             </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>&copy; 2026 Visito. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+            <div class="mock-stat">
+              <div class="mock-stat-label">Revenue via messaging</div>
+              <div class="mock-stat-value">$3.2k</div>
+              <div class="mock-stat-change">↑ this week</div>
+            </div>
+          </div>
+          <div class="mock-bar-chart">
+            <div class="mock-stat-label">Bookings this week</div>
+            <div class="mock-bars">
+              <div class="mock-bar" style="height:40%"></div>
+              <div class="mock-bar" style="height:55%"></div>
+              <div class="mock-bar" style="height:45%"></div>
+              <div class="mock-bar" style="height:70%"></div>
+              <div class="mock-bar" style="height:60%"></div>
+              <div class="mock-bar" style="height:85%"></div>
+              <div class="mock-bar" style="height:90%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ LOGOS ═══ -->
+  <section class="logos-section">
+    <div class="logos-inner">
+      <div class="logos-label">Trusted by customers in 20+ countries</div>
+      <div class="logos-row">
+        <div class="logo-placeholder">Customer 1</div>
+        <div class="logo-placeholder">Customer 2</div>
+        <div class="logo-placeholder">Customer 3</div>
+        <div class="logo-placeholder">Customer 4</div>
+        <div class="logo-placeholder">Customer 5</div>
+        <div class="logo-placeholder">Customer 6</div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ PROBLEM ═══ -->
+  <section class="problem-section">
+    <div class="problem-inner">
+      <div class="section-label">The problem</div>
+      <h2>Your customers are already messaging you. But you're not converting messages into bookings.</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-card-icon">⏱️</div>
+          <h3>Slow replies kill bookings</h3>
+          <p>Customers message when they're ready to book, but if you respond late, they reserve somewhere else.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-card-icon">🔁</div>
+          <h3>Same questions, every day</h3>
+          <p>Your team wastes time answering repetitive questions about pricing, availability, and services.</p>
+        </div>
+        <div class="problem-card">
+          <div class="problem-card-icon">💸</div>
+          <h3>No booking flow in chat</h3>
+          <p>Customers want to book in the conversation, but businesses can't automate the booking flow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ SOLUTION INTRO ═══ -->
+  <section class="solution-section">
+    <div class="solution-inner">
+      <div class="section-label">The solution</div>
+      <h2>Visito's AI agents turn every conversation into a booking opportunity</h2>
+      <p>Visito connects to your booking system and messaging channels and helps convert conversations into confirmed bookings.</p>
+    </div>
+  </section>
+  <!-- ═══ VALUE PROPS ═══ -->
+  <section class="valueprop-section">
+    <div class="valueprop-inner">
+      <div class="valueprop-row">
+        <div class="valueprop-text">
+          <h3>Show real-time pricing and availability</h3>
+          <p>Visito shares live pricing and availability in chat with a 2-way connection to your existing systems.</p>
+        </div>
+        <div class="valueprop-visual">[Product screenshot]</div>
+      </div>
+      <div class="valueprop-row reverse">
+        <div class="valueprop-text">
+          <h3>Close bookings and take payments</h3>
+          <p>Guide customers through the booking process and collect payment, and create the reservation in your system.</p>
+        </div>
+        <div class="valueprop-visual">[Product screenshot]</div>
+      </div>
+      <div class="valueprop-row">
+        <div class="valueprop-text">
+          <h3>One inbox for all channels</h3>
+          <p>Visito unifies all channels in one inbox, auto-tags leads, and sends automated follow-ups to drive more bookings.</p>
+        </div>
+        <div class="valueprop-visual">[Product screenshot]</div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ INDUSTRIES ═══ -->
+  <section class="industries-section">
+    <div class="industries-inner">
+      <h2>Built for businesses that run on messaging</h2>
+      <p>Visito works across industries where customers reach out via messaging to ask questions and make reservations.</p>
+      <div class="industries-grid">
+        <div class="industry-card">
+          <div class="industry-icon">🏨</div>
+          <h3>Hotels & hospitality</h3>
+          <p>Share real-time room rates and availability with PMS connection.</p>
+          <a class="industry-link" href="#">Learn more →</a>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">🏋️</div>
+          <h3>Fitness studios</h3>
+          <p>Answer class questions, book sessions, and manage reschedules and cancellations.</p>
+          <a class="industry-link" href="#">Learn more →</a>
+        </div>
+        <div class="industry-card">
+          <div class="industry-icon">🎾</div>
+          <h3>Padel & tennis clubs</h3>
+          <p>Check court availability, book slots, and handle changes.</p>
+          <a class="industry-link" href="#">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ RESULTS ═══ -->
+  <section class="results-section">
+    <div class="results-inner">
+      <h2>How does Visito help you?</h2>
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-number">3x</div>
+          <div class="result-label">Direct booking conversion</div>
+          <div class="result-desc">Convert high-intent customers in chat</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">80%+</div>
+          <div class="result-label">Conversations automated</div>
+          <div class="result-desc">Free up your team from repetitive work</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">24/7</div>
+          <div class="result-label">Availability</div>
+          <div class="result-desc">Automate bookings even when your team is offline</div>
+        </div>
+        <div class="result-card">
+          <div class="result-number">100+</div>
+          <div class="result-label">Languages</div>
+          <div class="result-desc">Respond in your customers' native language</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ INTEGRATIONS ═══ -->
+  <section class="integrations-section">
+    <div class="integrations-inner">
+      <h2>Connects to the systems you already use</h2>
+      <div class="integrations-grid">
+        <div class="integration-chip"><span class="integration-dot"></span> Cloudbeds</div>
+        <div class="integration-chip"><span class="integration-dot"></span> SiteMinder</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Mirai</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Oracle OPERA</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Wix Hotels</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Guesty</div>
+        <div class="integration-chip"><span class="integration-dot"></span> ABC GloFox</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Playtomic</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Shopify</div>
+        <div class="integration-chip"><span class="integration-dot"></span> WooCommerce</div>
+        <div class="integration-chip"><span class="integration-dot"></span> WordPress</div>
+        <div class="integration-chip"><span class="integration-dot"></span> WhatsApp</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Instagram</div>
+        <div class="integration-chip"><span class="integration-dot"></span> Messenger</div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonial-section">
+    <div class="testimonial-inner">
+      <h2>See why customers love Visito</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">Visito has been a game changer for our property.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://cdn.prod.website-files.com/659ea70342c43623b694723a/67f74c13dba9cb2a0500691f_Paolo.png" alt="Paola Espinoza">
+            </div>
+            <div>
+              <div class="testimonial-name">Paola Espinoza</div>
+              <div class="testimonial-role">Conecta Glamping</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">Visito helps us generate bookings on WhatsApp while we sleep.</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="https://cdn.prod.website-files.com/659ea70342c43623b694723a/67f74b915dd36a3c9d6c1c82_Maria.png" alt="María Heredia Osuna">
+            </div>
+            <div>
+              <div class="testimonial-name">María Heredia Osuna</div>
+              <div class="testimonial-role">Hotel Playa Victoria</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ FAQ ═══ -->
+  <section class="faq-section">
+    <div class="faq-inner">
+      <h2>Visito FAQs</h2>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">How long does it take to set up?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Most businesses are fully onboarded in under an hour. Our team handles the entire setup for you, including connecting your messaging channels, integrating your booking system, and training your AI agent on your business. You don't need to configure anything yourself.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Which channels and integrations are supported?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Visito connects to WhatsApp, Instagram, Facebook Messenger, and website live chat. It integrates with booking and management systems like Cloudbeds, SiteMinder, Mirai, Guesty, GloFox, Playtomic, and more. All conversations appear in a single inbox.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">What happens when the AI agent can't resolve a task?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Visito hands the conversation to your team with full context so the customer never has to repeat themselves. You can set rules for when handoffs happen, like specific request types or customer types, and your team picks up right where the AI agent left off.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Can I customize what the AI agent says and does?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Yes. You control the tone, the information it shares, the actions it can take, and when it escalates to a human. Your agent is trained on your FAQs, policies, pricing, and services so it sounds like your brand, not a generic chatbot.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">What languages does Visito support?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Visito responds in over 100 languages. It detects the customer's language and replies in the same one, so international guests and customers get a native experience without any extra setup.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">How much does Visito cost?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Pricing depends on your business size and needs. Book a demo and we'll put together a plan that fits.</div></div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ FINAL CTA ═══ -->
+  <section class="final-cta">
+    <div class="final-cta-inner">
+      <h2>Stop losing bookings to slow replies</h2>
+      <p>See how Visito turns your messaging channels into a #1 booking engine.</p>
+      <a class="btn-white" href="#">Schedule demo</a>
+    </div>
+  </section>
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="footer-brand-logo" href="#">
+            <svg viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:20px">
+              <text x="0" y="62" font-family="Inter, -apple-system, sans-serif" font-size="68" font-weight="800" fill="#007A61" letter-spacing="-3">visito</text>
+            </svg>
+          </a>
+          <div class="footer-badges">
+            <div class="footer-badge">Meta Business Partner</div>
+            <div class="footer-badge">Microsoft for Startups</div>
+            <div class="footer-badge">SiteMinder Innovation Partner</div>
+          </div>
+          <div class="footer-app-links">
+            <a class="footer-app-btn" href="#">App Store</a>
+            <a class="footer-app-btn" href="#">Google Play</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>AI agents</h4>
+          <a href="#">WhatsApp AI</a>
+          <a href="#">Instagram AI</a>
+          <a href="#">Messenger AI</a>
+        </div>
+        <div class="footer-col">
+          <h4>Industry</h4>
+          <a href="#">Hotel</a>
+          <a href="#">Fitness</a>
+          <a href="#">Padel</a>
+          <a href="#">Restaurant</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Guide</a>
+          <a href="#">API docs</a>
+          <a href="#">Integrations</a>
+          <a href="#">Blog</a>
+          <a href="#">Affiliates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">See a demo</a>
+          <a href="#">Customers</a>
+          <a href="#">About us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Visito.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+        </div>
+        <div class="footer-social">
+          <a href="#">X</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
